@@ -83,6 +83,9 @@ jobs:
   test:
     if: ${{ startsWith(github.ref, 'refs/tags/') != true && github.event.inputs.SNAPSHOT != 'true' }}
     runs-on: ubuntu-latest
+    # The tests take 9-16 minutes. Without a limit, a hung emulator shutdown holds the runner for GitHub's
+    # 6 hour default and the job ends as cancelled.
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
