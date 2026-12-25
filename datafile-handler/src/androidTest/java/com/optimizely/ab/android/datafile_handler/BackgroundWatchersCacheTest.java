@@ -115,7 +115,7 @@ public class BackgroundWatchersCacheTest {
         verify(logger).error(contains("Unable to update watching state for project id"), any(JSONException.class));
 
         assertFalse(backgroundWatchersCache.isWatching(new DatafileConfig("1", null)));
-        verify(logger).error(contains("Unable check if project id is being watched"), any(JSONException.class));
+        verify(logger).error(contains("Unable to check if project id is being watched"), any(JSONException.class));
 
         List<DatafileConfig> watchingProjectIds = backgroundWatchersCache.getWatchingDatafileConfigs();
         assertTrue(watchingProjectIds.isEmpty());

@@ -83,7 +83,7 @@ public class Client {
     }
 
     /**
-     * Adds a if-modified-since header to the open {@link URLConnection} if this value is
+     * Adds an if-modified-since header to the open {@link URLConnection} if this value is
      * stored in {@link OptlyStorage}.
      * @param urlConnection an open {@link URLConnection}
      */
@@ -100,7 +100,7 @@ public class Client {
     }
 
     /**
-     * Retrieves the last-modified head from a {@link URLConnection} and saves it
+     * Retrieves the last-modified header from a {@link URLConnection} and saves it
      * in {@link OptlyStorage}.
      * @param urlConnection a {@link URLConnection} instance
      */
@@ -136,7 +136,7 @@ public class Client {
                     scanner.close();
                 }
                 catch (Exception e) {
-                    logger.error("Problem with closing the scanner on a input stream" , e);
+                    logger.error("Problem with closing the scanner on an input stream" , e);
                 }
             }
         }
@@ -187,7 +187,7 @@ public class Client {
     }
 
     /**
-     * Bundles up a request allowing it's execution to be deferred
+     * Bundles up a request allowing its execution to be deferred
      * @param <T> The response type of the request
      */
     public interface Request<T> {

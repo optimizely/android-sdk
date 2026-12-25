@@ -60,7 +60,7 @@ class BackgroundWatchersCache {
      * Set the watching flag for the project id.
      * @param datafileConfig project id to set watching.
      * @param watching flag to signify if the project is running in the background.
-     * @return boolean indicating whether the set succeed or not
+     * @return boolean indicating whether the set succeeded or not
      */
     boolean setIsWatching(@NonNull DatafileConfig datafileConfig, boolean watching) {
         if (datafileConfig.getKey().isEmpty()) {
@@ -106,7 +106,7 @@ class BackgroundWatchersCache {
                 }
             }
         } catch (JSONException e) {
-            logger.error("Unable check if project id is being watched", e);
+            logger.error("Unable to check if project id is being watched", e);
         }
 
         return false;
