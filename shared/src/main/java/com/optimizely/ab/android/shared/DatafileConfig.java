@@ -118,7 +118,7 @@ public class DatafileConfig {
         return null;
     }
     /**
-     * To string either returns the proejct id as string or a concatenated string of project id
+     * To string either returns the project id as string or a concatenated string of project id
      * delimiter and environment key.
      * @return the string identification for the DatafileConfig
      */
